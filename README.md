@@ -94,6 +94,7 @@ A curated list of product launch platforms, communities, and directories where y
 - [Toolradar](https://toolradar.com) – Software and AI tool directory with prices checked on vendor pages; free listing for makers.
 - [Free Trial AI Tools](https://www.freetrialaitools.top/) – AI tool directory with free-plan and trial details and free editorial submission for qualifying tools.
 - [ToolWorthy](https://www.toolworthy.ai/) – AI tools directory with editorial listings, category rankings, and guides. Public browsing is free. Vendor submission is paid only (Fast Listing $49 or Verified Listing $99, one-time); paid placement does not change rankings or scores.
+- [TiorAI](https://tiorai.com/submit/) – English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary; submitting a tool is free but needs an account, and editors review each entry.
 
 ## Indie Maker Communities
 
