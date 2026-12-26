@@ -62,6 +62,7 @@ A curated list of product launch platforms, communities, and directories where y
 - [RankCert](https://rankcert.com) – Weekly launch board for indie makers and SaaS founders; up to 20 free launches a week, a permanent product page, and a dofollow link while the maker's site shows the badge.
 - [Shortlist SaaS](https://shortlistsaas.com/for-founders) – SaaS directory where people describe what they need and see listed products ranked by an AI fit score; founders can list up to 5 products per account for free.
 - [FinderLaunch](https://finderlaunch.com) – Community launch platform with upvotes and comments; the free launch needs no badge and goes live 65 or more days after submitting, every product page links out with a dofollow link, and a $4.99 one-time Premium launch picks the day.
+- [SwipeToLaunch](https://swipetolaunch.com/submit) – Launch directory for startups, SaaS and apps where people vote by swiping right or left, with a weekly leaderboard; free listing with a homepage badge, or a one-time paid listing from $9 without one.
 
 ## AI & Tool-Focused Launch Directories
 
