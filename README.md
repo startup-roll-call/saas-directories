@@ -22,6 +22,7 @@ A curated list of product launch platforms, communities, and directories where y
 - [Product Hunt](https://www.producthunt.com) – The go-to platform for launching tech products and startups.
 - [Product Launchify](https://www.productlaunchify.com) – A community-driven product launch platform for launching and discovering tech products.
 - [Go Publicly](https://www.go-publicly.com) – A Product Hunt Alternative for Indie Hackers and Solopreneurs (SaaS and Tech Products).
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
 - [BetaList](https://betalist.com) – Launch your startup to get early feedback from early adopters.
 - [StartupBase](https://startupbase.io) – Share your startup and connect with makers.
 - [Launching Next](https://www.launchingnext.com) – List your project for free exposure.
